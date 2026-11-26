@@ -1,0 +1,11 @@
+{"at":0,"kind":"request","record":{"id":"r","steps":[{"action":"slot","deps":[],"reversible":true},{"action":"prepare","deps":["slot"],"reversible":true}]}}
+{"at":1,"kind":"claim","record":{"id":"r","action":"slot","attempt":"s"}}
+{"at":2,"kind":"done","record":{"attempt":"s","outcome":"applied","effect":"bench"}}
+{"at":3,"kind":"claim","record":{"id":"r","action":"prepare","attempt":"p"}}
+{"at":4,"kind":"stop","record":{"id":"r"}}
+{"at":5,"kind":"done","record":{"attempt":"p","outcome":"no_effect"}}
+{"at":6,"kind":"undo","record":{"id":"r","action":"slot","effect":"bench","attempt":"u"}}
+{"at":7,"kind":"undone","record":{"attempt":"u","outcome":"unknown"}}
+{"at":8,"kind":"inspect","record":{"id":"r"}}
+{"at":9,"kind":"undone","record":{"attempt":"u","outcome":"removed"}}
+{"at":10,"kind":"inspect","record":{"id":"r"}}

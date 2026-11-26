@@ -1,0 +1,16 @@
+{"at":0,"kind":"request","record":{"id":"r","steps":[{"action":"station","deps":[],"reversible":true},{"action":"derive","deps":["station"],"reversible":true},{"action":"tag","deps":["station"],"reversible":true},{"action":"edge","deps":["derive"],"reversible":false}]}}
+{"at":1,"kind":"claim","record":{"id":"r","action":"station","attempt":"s"}}
+{"at":2,"kind":"done","record":{"attempt":"s","outcome":"applied","effect":"slot"}}
+{"at":3,"kind":"claim","record":{"id":"r","action":"derive","attempt":"d"}}
+{"at":3,"kind":"claim","record":{"id":"r","action":"tag","attempt":"t"}}
+{"at":4,"kind":"done","record":{"attempt":"d","outcome":"applied","effect":"manifest"}}
+{"at":5,"kind":"claim","record":{"id":"r","action":"edge","attempt":"e"}}
+{"at":6,"kind":"stop","record":{"id":"r"}}
+{"at":7,"kind":"done","record":{"attempt":"e","outcome":"unknown"}}
+{"at":8,"kind":"undo","record":{"id":"r","action":"derive","effect":"manifest","attempt":"early"}}
+{"at":9,"kind":"done","record":{"attempt":"t","outcome":"applied","effect":"tagged"}}
+{"at":10,"kind":"undo","record":{"id":"r","action":"tag","effect":"tagged","attempt":"ut"}}
+{"at":11,"kind":"undone","record":{"attempt":"ut","outcome":"removed"}}
+{"at":12,"kind":"restart","record":{}}
+{"at":13,"kind":"done","record":{"attempt":"e","outcome":"applied","effect":"received"}}
+{"at":14,"kind":"inspect","record":{"id":"r"}}
